@@ -1,0 +1,605 @@
+{
+  "header": {
+    "nav": {
+      "solutions": "Solutions",
+      "whyFoundlab": "Why Foundlab?",
+      "useCases": "Use Cases",
+      "technology": "Technology",
+      "partners": "Partners",
+      "ariaLabel": "Main navigation",
+      "ariaLabelMobile": "Mobile navigation"
+    },
+    "demoButton": "Request a Demo"
+  },
+  "hero": {
+    "title": "Umbrella",
+    "subtitle": "The Auditable Trust Infrastructure designed to convert the burden of regulatory compliance into a defensible competitive advantage.",
+    "tagline": "Developed by Foundlab. Built on Google Cloud. Accelerated by NVIDIA. Trusted by Institutions.",
+    "cta": "Explore the Platform",
+    "poweredBy": {
+      "foundlab": "Developed by Foundlab.",
+      "gcp": "Run on Google Cloud.",
+      "nvidia": "Accelerated by NVIDIA.",
+      "trustedBy": "Trusted by Institutions."
+    }
+  },
+  "painPoints": {
+    "supertitle": "Market Context",
+    "title": "The Core Dilemmas of Trust in Finance",
+    "cards": {
+      "heterogeneity": {
+        "title": "Data Heterogeneity",
+        "text": "Analysts face a massive volume of unstructured data, requiring costly manual standardization that introduces risk and erodes efficiency."
+      },
+      "operationalRisk": {
+        "title": "High Operational Risk",
+        "text": "Manual processes are prone to costly human errors, affecting critical operations and exposing the institution to significant financial and reputational risk."
+      },
+      "regulatoryPressure": {
+        "title": "Intense Regulatory Pressure",
+        "text": "Increasing regulatory scrutiny demands complete transparency and traceability, requiring a mathematically sound and irrefutably auditable trail for every decision."
+      }
+    }
+  },
+  "customerJourney": {
+    "supertitle": "Our Solution: The ATI",
+    "title": "A New Category: Auditable Trust Infrastructure",
+    "steps": {
+      "ingestion": {
+        "title": "1. Ingestion & Parsing-First",
+        "text": "Documents are ingested via a secure API and held exclusively in-memory. A `documentHash` is generated, and our specialized Parser AI (using Document AI or LLMs) converts unstructured data into a versioned, canonical `parsedData`—the single source of truth for the entire process."
+      },
+      "validation": {
+        "title": "2. Multi-Engine Analysis & Scoring",
+        "text": "The Cognitive Orchestrator dispatches tasks to AI 'Personas' (e.g., CFA Analyst). Each decision generates an **Explainable Score**, paired with a natural language justification ('Rationale') that details the 'why' behind the assessment. This mitigates AI hallucination and transforms analysis into a defensible thesis."
+      },
+      "evidence": {
+        "title": "3. Generation of Immutable Audit Evidence (Veritas Protocol)",
+        "text": "Each decision is sealed with a unique `DecisionID` into a cryptographically-signed, hash-chained Audit Package. We deliver mathematical proof of compliance, not just logs, providing a 100% traceable and irrefutable audit trail for regulators."
+      }
+    }
+  },
+  "whyFoundlab": {
+    "supertitle": "Why Foundlab?",
+    "title": "A Foundational Layer for Digital Trust",
+    "pillar": {
+      "title": "Architectural Pillar: Radical Security (Zero-Persistence)",
+      "text": "Our Zero-Persistence architecture is non-negotiable. Sensitive client data is NEVER STORED ON DISK. Ever. All processing occurs in volatile memory, eliminating an entire class of data breach risks and ensuring native compliance by design."
+    },
+    "vision": {
+      "title": "Our Core Vision",
+      "text": "Our vision is to shift the conversation from mere efficiency to complete defensibility. We don't just offer a tool; we provide the foundational layer for your operations. We empower analysts to make strategic decisions that are irrefutably correct and auditable because they are built on a trusted foundation."
+    },
+    "philosophy": {
+      "title": "'By-Design' Philosophy",
+      "text": "Security and auditability aren't features; they are the bedrock of our infrastructure. We believe trust must be a programmable, inherent component of the financial market's operational backbone, allowing our clients to innovate with confidence."
+    },
+    "cards": {
+      "privacy": {
+        "title": "Privacy by Design & Zero-Persistence",
+        "text": "Our Zero-Persistence policy means sensitive data is processed in-memory and never stored on disk, eliminating exposure risks and ensuring compliance with data privacy regulations like LGPD and BACEN."
+      },
+      "resilience": {
+        "title": "Antifragile Resilience",
+        "text": "Our SRE architecture doesn't just withstand failures—it strengthens under stress. With health checks, automatic retries, and audited infrastructure fallback (including GPUs), we guarantee uninterrupted performance."
+      },
+      "auditability": {
+        "title": "Absolute Auditability (Veritas Protocol)",
+        "text": "The Veritas Protocol moves beyond logs to provide mathematical proof. Every `DecisionID` seals an immutable, hash-chained audit trail. We shift the paradigm from 'trust us' to 'verify mathematically,' providing irrefutable proof of diligence for regulators and auditors."
+      }
+    }
+  },
+  "aiTrust": {
+    "supertitle": "Our AI Philosophy",
+    "title": "Trust in AI: Our Core Principles",
+    "subtitle": "For us, trust isn't a feature—it's the foundation. We build our AI on three fundamental pillars to ensure every decision is not only accurate but also transparent, fair, and defensible.",
+    "cards": {
+      "explainability": {
+        "title": "Explainability (XAI)",
+        "text": "Our answer to the 'black-box' problem. Every AI-generated score is accompanied by a 'Rationale' that explains the 'why,' transforming a number into a defensible, 100% auditable thesis."
+      },
+      "biasMitigation": {
+        "title": "Bias Mitigation & Critic-Loop",
+        "text": "We employ a sophisticated 'critic-loop,' where one AI model validates the output of another to mitigate bias and hallucinations. This is combined with diverse datasets and human oversight to ensure fairness."
+      },
+      "robustModels": {
+        "title": "Robust Models & Flywheel",
+        "text": "Our infrastructure leverages state-of-the-art models like Google Gemini. Through our 'Flywheel' system (MLOps), we continuously monitor performance and trigger auditable retraining pipelines, ensuring our AI improves over time."
+      }
+    }
+  },
+  "performanceChart": {
+    "supertitle": "Proven Efficiency",
+    "title": "Drastic Reduction in Analysis Time",
+    "subtitle": "See the quantitative impact of our platform on critical financial tasks. We automate manual work so your team can focus on high-value strategic decisions.",
+    "manualProcess": "Manual Process",
+    "withFoundlab": "With Foundlab",
+    "yAxisLabel": "Time (minutes)",
+    "tasks": {
+      "compliance": "Compliance Analysis",
+      "dueDiligence": "Due Diligence (100 docs)",
+      "regulatoryReport": "Regulatory Report Generation"
+    }
+  },
+  "results": {
+    "supertitle": "Tangible Outcomes",
+    "title": "Transforming Compliance into Competitive Advantage",
+    "accuracy": {
+      "label": "Extraction Accuracy",
+      "description": "Precision in data extraction from complex, unstructured documents, validated against financial benchmarks."
+    },
+    "audited": {
+      "label": "Value Audited in PoC",
+      "description": "Total asset value processed under the Veritas Protocol during our Proof of Concept phase, ensuring 100% auditability."
+    },
+    "reduction": {
+      "label": "Reduction in Manual Labor",
+      "description": "Average time saved across compliance, due diligence, and reporting tasks, freeing up analysts for strategic work."
+    },
+    "defensibility": {
+      "label": "Decision Defensibility",
+      "description": "Achieved through the Veritas Protocol, providing mathematical, irrefutable proof for every automated decision."
+    }
+  },
+  "aiEngines": {
+    "supertitle": "Cognitive Architecture",
+    "title": "Intelligence as Infrastructure: Auditable, Resilient, and Precise.",
+    "subtitle": "Our approach does not rely on a single AI model. We operate an orchestra of specialized cognitive engines—including Google Gemini and NVIDIA NIMs—to deliver decisions at scale with irrefutable precision, resilience, and auditability.<br/><br/>Instead of treating AI as an isolated tool, we build it as a fundamental infrastructure layer. The result is auditable computational trust: the source of truth for engineering, compliance, and the due diligence of partners and investors.",
+    "architecture": {
+      "title": "An Orchestra, Not a Solo Instrument.",
+      "subtitle": "Each engine in our architecture—a Core Engine—is an elite specialist with a critical function. Together, they transform raw data into defensible decisions. This symphony is conducted by our Cognitive Orchestrator, the maestro who ensures the right tool is used for the right task, at the right time.",
+      "nodes": {
+        "input": {
+          "title": "Data Ingress",
+          "description": "Ingests any unstructured document (PDF, images, etc.) into volatile memory."
+        },
+        "gemini": {
+          "title": "Cognitive Orchestrator",
+          "description": "Integrates Google & NVIDIA models and orchestrates our specialized engines."
+        },
+        "output": {
+          "title": "Auditable Egress",
+          "description": "Delivers structured JSON and a signed, hash-chained Audit Package (WORM)."
+        },
+        "engines": {
+          "title": "Engine Samples:"
+        }
+      }
+    },
+    "coreEngines": {
+      "title": "Our Cognitive Engines (Core Engines)"
+    },
+    "resilience": {
+      "title": "Designed for Absolute Resilience",
+      "techIndependence": {
+        "title": "Technological Independence",
+        "text": "Our architecture is agnostic. An Engine Abstraction Layer acts as an intelligent router, selecting the best engine (Google Gemini, NVIDIA NIMs, etc.) for each task based on cost, performance, and availability."
+      },
+      "fallback": {
+        "title": "Automated & Audited Fallback",
+        "text": "If a primary engine fails, our Orchestrator detects it, logs the event in the audit trail, and instantly triggers a fallback engine, ensuring total operational continuity without data or context loss."
+      }
+    },
+    "predictive": {
+      "title": "From Reactive to Predictive: Intelligence that Acts",
+      "text": "Our platform doesn't just analyze the present; it anticipates the future. The Guardian AI identifies asset degradation or an increase in risk clauses over time. Based on these insights, the Burn Engine can execute autonomous, audited actions, such as escalating a document for human review or instructing an external system to pause a high-risk process."
+    },
+    "conclusion": {
+      "title": "The Competitive Advantage of Trust.",
+      "p1": "In summary, our architecture doesn't just apply AI: it implements a distributed intelligence system.",
+      "p2": "It is this orchestra of engines that allows us to transform the burden of compliance into a competitive advantage. We deliver decisions that are not just fast, but fundamentally reliable and mathematically irrefutable."
+    }
+  },
+  "aiEngineCarousel": {
+    "clickToLearnMore": "Click to learn more",
+    "orchestrator": {
+      "shortDescription": "Acts as the brain of the operation, dynamically orchestrating each engine to perform its task with maximum efficiency."
+    },
+    "parser": {
+      "shortDescription": "Converts complex, unstructured documents (PDFs, images) into a clean, standardized JSON format."
+    },
+    "analyst": {
+      "shortDescription": "Operates as a specialist (e.g., Chartered Financial Analyst) to perform detailed, asset-by-asset assessments."
+    },
+    "chiefStrategist": {
+      "shortDescription": "Consolidates granular analyses to evaluate the portfolio as a whole."
+    },
+    "complianceShield": {
+      "shortDescription": "Ensures that sensitive data is processed exclusively in volatile memory, being irretrievably discarded after use."
+    },
+    "sreAntifragile": {
+      "shortDescription": "Ensures maximum service availability and continuity through automated defenses."
+    }
+  },
+  "aiEngineModal": {
+    "orchestrator": {
+      "title": "Cognitive Orchestrator (The Maestro)",
+      "content": [
+        {
+          "type": "h4",
+          "text": "Function"
+        },
+        {
+          "type": "p",
+          "text": "Acts as the brain of the operation, dynamically orchestrating each engine to perform its task with maximum efficiency."
+        },
+        {
+          "type": "h4",
+          "text": "Key Innovation"
+        },
+        {
+          "type": "p",
+          "text": "Our Critic-Loop transforms the AI 'black box' into a 'crystal box'. One engine validates the output of another, mitigating the risk of hallucinations and ensuring consistent, verifiable responses."
+        }
+      ]
+    },
+    "parser": {
+      "title": "Precision Parser (The Data Specialist)",
+      "content": [
+        {
+          "type": "h4",
+          "text": "Function"
+        },
+        {
+          "type": "p",
+          "text": "Converts complex, unstructured documents (PDFs, images) into a clean, standardized JSON format."
+        },
+        {
+          "type": "h4",
+          "text": "Key Innovation"
+        },
+        {
+          "type": "p",
+          "text": "Powered by Google Document AI, it creates a 'single source of truth' from raw data, eliminating the 'garbage in, garbage out' problem."
+        }
+      ]
+    },
+    "analyst": {
+      "title": "Granular Analyst (The CFA Persona)",
+      "content": [
+        {
+          "type": "h4",
+          "text": "Function"
+        },
+        {
+          "type": "p",
+          "text": "Operates as a specialist (e.g., Chartered Financial Analyst) to perform detailed, asset-by-asset assessments."
+        },
+        {
+          "type": "h4",
+          "text": "Key Innovation"
+        },
+        {
+          "type": "p",
+          "text": "It generates an Explainable Score, where each score is accompanied by a clear justification. We don't just say 'what,' we explain 'why.'"
+        }
+      ]
+    },
+    "chiefStrategist": {
+      "title": "Chief Strategist (The Macro Visionary)",
+      "content": [
+        {
+          "type": "h4",
+          "text": "Function"
+        },
+        {
+          "type": "p",
+          "text": "Consolidates granular analyses to evaluate the portfolio as a whole."
+        },
+        {
+          "type": "h4",
+          "text": "Key Innovation"
+        },
+        {
+          "type": "p",
+          "text": "It transforms complex data into strategic recommendations, identifying systemic risks, currency exposure, and asset concentration."
+        }
+      ]
+    },
+    "complianceShield": {
+      "title": "Compliance Shield (The Security Guardian)",
+      "content": [
+        {
+          "type": "h4",
+          "text": "Function"
+        },
+        {
+          "type": "p",
+          "text": "Ensures that sensitive data is processed exclusively in volatile memory, being irretrievably discarded after use."
+        },
+        {
+          "type": "h4",
+          "text": "Key Innovation"
+        },
+        {
+          "type": "p",
+          "text": "It implements our Zero-Persistence policy, creating a complete audit trail (Veritas Protocol) without ever retaining the original data."
+        }
+      ]
+    },
+    "sreAntifragile": {
+      "title": "SRE Antifragile (The Continuity Guardian)",
+      "content": [
+        {
+          "type": "h4",
+          "text": "Function"
+        },
+        {
+          "type": "p",
+          "text": "Ensures maximum service availability and continuity through automated defenses."
+        },
+        {
+          "type": "h4",
+          "text": "Key Innovation"
+        },
+        {
+          "type": "p",
+          "text": "It uses continuous health checks, intelligent retries, and a sophisticated fallback system for AI models and infrastructure, ensuring the operation never stops."
+        }
+      ]
+    }
+  },
+  "caseStudies": {
+    "supertitle": "Practical Applications",
+    "title": "Use Cases in the Financial Market",
+    "assetManagement": {
+      "cardTitle": "Asset Management",
+      "cardDescription": "Automate portfolio compliance analysis, identify mandate deviations, and generate risk reports in minutes, not days.",
+      "modalTitle": "Use Case: Asset Management",
+      "modalContent": {
+        "p1": "Asset managers face the constant challenge of monitoring hundreds of portfolios against complex investment mandates. The manual process is slow, error-prone, and consumes valuable time that could be dedicated to strategic analysis.",
+        "h4_1": "How Foundlab Transforms the Process:",
+        "li1": "<strong>Automated Compliance Analysis:</strong> Our AI ingests portfolio documents and automatically cross-references them with pre-configured mandate rules and risk policies.",
+        "li2": "<strong>Instant Deviation Identification:</strong> Any non-compliance, such as over-concentration or policy breaches, is flagged immediately by our Granular Analyst.",
+        "li3": "<strong>Explainable Score (Rationale):</strong> Each alert is accompanied by a clear, AI-generated justification, empowering the analyst to understand and defend the decision, strengthening trust with clients and auditors.",
+        "li4": "<strong>Generation of Auditable Evidence:</strong> The platform generates detailed reports and the Audit Package. The unique `DecisionID` from the Veritas Protocol offers mathematical proof of compliance, making every check defensible.",
+        "h4_2": "Impact:",
+        "quote": "A mid-sized asset manager reduced portfolio compliance verification time by <strong>95%</strong>, from 4 hours per analyst/day to less than 15 minutes. This freed up the team to focus on portfolio optimization and client relationships, eliminating manual verification errors."
+      }
+    },
+    "privateBanking": {
+      "cardTitle": "Private Banking & Wealth Management",
+      "cardDescription": "Instantly validate portfolio suitability, ensuring regulatory compliance and strengthening client trust.",
+      "modalTitle": "Use Case: Private Banking",
+      "modalContent": {
+        "p1": "Suitability analysis is a pillar of regulation and trust in Private Banking. Ensuring that every investment recommendation is perfectly aligned with the client's risk profile is crucial, but complex to scale and audit.",
+        "h4_1": "Our Solution for Suitability:",
+        "li1": "<strong>Real-Time Validation:</strong> When building or rebalancing a portfolio, the platform instantly checks each asset against the client's profile, generating a suitability score.",
+        "li2": "<strong>Alerts with Justification:</strong> If an investment is unsuitable, the system alerts the manager with a clear 'Rationale' (e.g., 'product risk exceeds client tolerance').",
+        "li3": "<strong>Defensible Audit Trail:</strong> Each suitability check generates an immutable record via the Veritas Protocol, creating defensible proof that fiduciary duty was met, protecting both the institution and the client.",
+        "h4_2": "Impact:",
+        "quote": "A major private bank implemented Foundlab and achieved <strong>100% compliance</strong> in internal suitability audits over the next 6 months, while also increasing client satisfaction by providing transparent justifications for investment recommendations."
+      }
+    },
+    "mergersAndAcquisitions": {
+      "cardTitle": "Mergers & Acquisitions (M&A)",
+      "cardDescription": "Accelerate due diligence by analyzing hundreds of financial documents, extracting KPIs, and systematically identifying 'red flags'.",
+      "modalTitle": "Use Case: Mergers & Acquisitions (M&A)",
+      "modalContent": {
+        "p1": "The due diligence process in M&A involves analyzing a massive volume of documents. This is traditionally a monumental manual effort, creating bottlenecks and the risk of missing critical information ('red flags').",
+        "h4_1": "Streamlining Due Diligence:",
+        "li1": "<strong>High-Volume Ingestion:</strong> The platform can process an entire data room, ingesting hundreds or thousands of documents (contracts, financial statements, etc.) in parallel.",
+        "li2": "<strong>Automated Red Flag Detection:</strong> AI Personas trained for M&A can automatically scan for problematic clauses, financial inconsistencies, or missing information, flagging them for human review.",
+        "li3": "<strong>KPI Extraction:</strong> Key Performance Indicators are extracted and structured automatically, allowing the deal team to build financial models faster and with greater accuracy.",
+        "li4": "<strong>Consolidated Risk Report:</strong> The Chief Strategist engine provides a consolidated report summarizing all findings, complete with rationales and links back to the source documents, all recorded with a `DecisionID`.",
+        "h4_2": "Impact:",
+        "quote": "An M&A advisory firm reduced the initial document review phase of a due diligence process from <strong>two weeks to just one day</strong>, allowing their team to focus immediately on strategic valuation and negotiation."
+      }
+    },
+    "regulatoryReporting": {
+      "cardTitle": "Regulatory Reporting",
+      "cardDescription": "Automate the generation of complex regulatory reports, ensuring data accuracy and providing an irrefutable audit trail for every number.",
+      "modalTitle": "Use Case: Regulatory Reporting",
+      "modalContent": {
+        "p1": "Generating reports for regulatory bodies like BACEN or CVM is a high-stakes, repetitive task. Errors can lead to significant fines, and proving data lineage is often a complex manual process.",
+        "h4_1": "Automating with Trust:",
+        "li1": "<strong>Data Aggregation and Validation:</strong> The platform ingests data from multiple source systems, validates its integrity, and structures it according to the specific report template.",
+        "li2": "<strong>Automated Report Generation:</strong> The AI fills the regulatory templates automatically, using the validated and structured data.",
+        "li3": "<strong>Veritas Protocol as Proof:</strong> Every single data point in the final report is backed by the Veritas Protocol. If a regulator questions a number, you can provide a complete, hash-chained audit trail tracing it back to the source document and the AI's analysis, sealed by a `DecisionID`.",
+        "h4_2": "Impact:",
+        "quote": "A financial institution automated its quarterly reporting process, reducing generation time by <strong>98%</strong> and, more importantly, providing the compliance team with mathematical proof of diligence, transforming audits from a source of stress into a demonstration of control."
+      }
+    }
+  },
+  "technology": {
+    "supertitle": "Our Stack",
+    "title": "Built on a Foundation of Excellence",
+    "tabs": {
+      "infra": "Infrastructure",
+      "security": "Security",
+      "sre": "SRE",
+      "aiTrust": "AI Trust"
+    },
+    "infra": {
+      "text": "Our platform is built on a cutting-edge, serverless-first stack, primarily leveraging the Google Cloud and NVIDIA ecosystems to ensure scalability, performance, and global reach. Click on an icon to learn more."
+    },
+    "security": {
+      "privacy": {
+        "title": "Radical Privacy (Zero-Persistence)",
+        "text": "Sensitive data is <strong>never</strong> written to disk. All processing occurs in volatile memory, eliminating an entire class of data breach risks and ensuring native compliance by design."
+      },
+      "auditability": {
+        "title": "Veritas Protocol",
+        "text": "Every decision is sealed with a unique `DecisionID` and recorded in an immutable, hash-chained audit trail in BigQuery. We provide mathematical proof, not just logs."
+      },
+      "encryption": {
+        "title": "End-to-End Encryption",
+        "text": "Data is encrypted in transit with TLS 1.3+ and at rest using Google's KMS with Customer-Managed Encryption Keys (CMEK), giving you full control over data access."
+      },
+      "integration": {
+        "title": "Secure Integration",
+        "text": "Built on Google Cloud Run and GKE Autopilot within a secure VPC, protected by IAM, Secret Manager, and VPC Service Controls to prevent data exfiltration."
+      }
+    },
+    "sre": {
+      "antifragile": {
+        "title": "Antifragile by Design",
+        "text": "Our architecture is designed to become stronger under stress. Failures are not just tolerated; they are anticipated, handled automatically, and made auditable."
+      },
+      "resilience": {
+        "title": "Multi-Layered Resilience",
+        "text": "We use asynchronous communication via Pub/Sub with Dead-Letter Queues (DLQs) and automated, audited engine fallback to ensure no request is ever lost."
+      },
+      "slos": {
+        "title": "SLO-Driven Operations",
+        "text": "We operate based on strict Service Level Objectives (SLOs), with proactive monitoring and alerting to ensure the platform's reliability and performance always meet your needs."
+      }
+    },
+    "aiTrustTab": {
+      "hallucination": {
+        "title": "Hallucination Mitigation",
+        "text": "We employ a 'Critic-Loop' where one AI model validates the output of another. This, combined with our 'Rationale' requirement, forces the AI to justify its findings, dramatically reducing the risk of baseless conclusions."
+      },
+      "explainability": {
+        "title": "Explainability (XAI)",
+        "text": "Every score comes with a 'Rationale' in natural language. We solve the 'black-box' problem by making every AI decision transparent, understandable, and defensible to humans."
+      },
+      "bias": {
+        "title": "Bias Monitoring & Mitigation",
+        "text": "Our models are continuously evaluated against diverse datasets to detect and correct for biases. The Flywheel system allows for rapid, audited retraining to maintain fairness."
+      },
+      "evaluation": {
+        "title": "Continuous Evaluation (Flywheel)",
+        "text": "Low-confidence flags and human feedback are captured and fed into our MLOps Flywheel. This triggers audited retraining pipelines in Vertex AI, ensuring our models continuously learn and improve in a traceable manner."
+      }
+    }
+  },
+  "technologyTooltip": {
+    "close": "Close tooltip for {techName}",
+    "gcp": {
+      "name": "Google Cloud Platform",
+      "description": "The foundational cloud for our serverless, secure, and scalable infrastructure."
+    },
+    "cloudRun": {
+      "name": "Google Cloud Run",
+      "description": "Our primary compute platform for scalable, serverless microservices."
+    },
+    "vertexAi": {
+      "name": "Google Vertex AI",
+      "description": "Used for managing and deploying Google's foundation models (Gemini) and our custom-trained models."
+    },
+    "docker": {
+      "name": "Microservices & Containers",
+      "description": "Our architecture is based on containerized microservices, ensuring isolation, scalability, and maintainability."
+    },
+    "gemini": {
+      "name": "Google Gemini",
+      "description": "We leverage the advanced reasoning capabilities of the Gemini family (1.5 Pro/Flash) for complex analysis."
+    },
+    "nvidia": {
+      "name": "NVIDIA GPUs & NIM",
+      "description": "We use NVIDIA GPUs (A100/L4) and NVIDIA Inference Microservices (NIMs) for high-performance, low-latency workloads."
+    }
+  },
+  "partners": {
+    "title": "Our Ecosystem of Trust",
+    "partners": {
+      "gcp": "Google Cloud",
+      "nvidia": "NVIDIA",
+      "governance": "Governance & Compliance",
+      "validation": "Institutional Validation",
+      "elitteCapital": "Elitte Capital",
+      "saLaw": "SA LAW"
+    }
+  },
+  "footer": {
+    "title": "Ready to Transform Your Operations?",
+    "subtitle": "Request a personalized demo and discover how Foundlab's Auditable Trust Infrastructure can turn your compliance burden into a strategic advantage.",
+    "form": {
+      "placeholder": "Enter your corporate email",
+      "button": "Request Demo",
+      "error": "Please enter a valid email address.",
+      "submitted": {
+        "title": "Thank You!",
+        "text": "Your demo request has been received. Our team will contact you shortly."
+      }
+    },
+    "copyright": "© {year} Foundlab. All rights reserved.",
+    "terms": "Terms of Service",
+    "privacy": "Privacy Policy",
+    "nav": {
+      "home": "Home",
+      "challenges": "Challenges",
+      "solutions": "Solutions",
+      "whyFoundlab": "Why Foundlab",
+      "aiEngines": "AI Engines",
+      "useCases": "Use Cases",
+      "technology": "Technology",
+      "partners": "Partners",
+      "contact": "Contact"
+    }
+  },
+  "veritasDemo": {
+    "supertitle": "The Veritas Protocol",
+    "title": "Witness the Audit Trail in Action",
+    "subtitle": "Follow a document through our infrastructure and see how every step is immutably recorded, creating a mathematically verifiable chain of evidence.",
+    "timeline": {
+      "ingestion": "1. Ingestion",
+      "extraction": "2. AI Extraction",
+      "validation": "3. AI Validation",
+      "analysis": "4. AI Analysis & Scoring",
+      "package": "5. Final Audit Package"
+    },
+    "document": {
+      "title": "document.pdf",
+      "greeting": "Dear Investor,",
+      "asset1Label": "Asset:",
+      "asset1Value": "Debêntures XPTO S.A.",
+      "cnpjLabel": "CNPJ:",
+      "cnpjValue": "12.345.678/0001-99",
+      "allocationLabel": "Allocation:",
+      "asset2Label": "Asset:",
+      "asset2Value": "Fundo de Investimento ABC",
+      "isinLabel": "ISIN:",
+      "isinValue": "BR1234567890",
+      "invalid": "(INVALID)"
+    },
+    "logs": {
+      "title": "Veritas Protocol Logs",
+      "ingestion": [
+        "SERVICE: ingress-service",
+        "EVENT: DOCUMENT_RECEIVED",
+        "documentHash: a1b2c3d4...",
+        "STATUS: Published to 'doc-requests' topic",
+        "Veritas Hash: 2f8e..."
+      ],
+      "extraction": [
+        "SERVICE: parser-service",
+        "EVENT: DATA_EXTRACTION_COMPLETE",
+        "ENGINE: Google Document AI",
+        "Entities Found: 5",
+        "STATUS: Published `parsedData`",
+        "Veritas Hash: 8a9b..."
+      ],
+      "validation": [
+        "SERVICE: cognitive-orchestrator",
+        "EVENT: VALIDATION_STARTED",
+        "PERSONA: Compliance Officer",
+        "TASK: Validate identifiers",
+        "STATUS: ISIN 'BR1234567890' FAILED checksum",
+        "Veritas Hash: c7d6..."
+      ],
+      "analysis": [
+        "SERVICE: cognitive-orchestrator",
+        "EVENT: ANALYSIS_COMPLETE",
+        "PERSONA: CFA Analyst",
+        "ENGINE: Gemini 1.5 Pro",
+        "STATUS: Scores & Rationales generated",
+        "Veritas Hash: 5e4f..."
+      ],
+      "final": [
+        "SERVICE: egress-service",
+        "EVENT: AUDIT_PACKAGE_SEALED",
+        "decisionId: dec_xyz789",
+        "Final Hash: 9g8h... (Chained)",
+        "STATUS: Delivered to downstream. Evidence archived (WORM)."
+      ]
+    },
+    "json": {
+      "title": "Final JSON Output",
+      "calculating": "\"...calculating...\"",
+      "rationale1": "\"Compliant asset from a known issuer.\"",
+      "rationale2": "\"Asset is non-compliant due to an invalid ISIN identifier, posing a high risk.\""
+    }
+  }
+}

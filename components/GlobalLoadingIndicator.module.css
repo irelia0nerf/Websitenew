@@ -1,0 +1,19 @@
+@keyframes shimmer {
+  0% {
+    background-position: 100% 0;
+  }
+  100% {
+    background-position: -100% 0;
+  }
+}
+.loadingBarInner {
+  background: linear-gradient(
+    to right,
+    transparent,
+    var(--accent-primary),
+    var(--accent-secondary),
+    transparent
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s linear infinite;
+}
